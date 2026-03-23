@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">Sorting Visualizer</div>
+        <div class="nav-controls">
+            <button id="btn-new-array" class="nav-btn">Generate New Array</button>
+            <div class="slider-container">
+                <label for="array-size">Size: <span id="size-value">50</span></label>
+                <input type="range" id="array-size" min="10" max="200" value="50">
+            </div>
+            <div class="slider-container">
+                <label for="speed">Speed: <span id="speed-value">50</span></label>
+                <input type="range" id="speed" min="1" max="100" value="50">
+            </div>
+            <div class="algo-buttons">
+                <button class="nav-btn algo-btn" data-algo="mergeSort">Merge Sort</button>
+                <button class="nav-btn algo-btn" data-algo="quickSort">Quick Sort</button>
+                <button class="nav-btn algo-btn" data-algo="heapSort">Heap Sort</button>
+                <button class="nav-btn algo-btn" data-algo="bubbleSort">Bubble Sort</button>
+                <button class="nav-btn algo-btn" data-algo="insertionSort">Insertion Sort</button>
+                <button class="nav-btn algo-btn" data-algo="selectionSort">Selection Sort</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="array-container" id="array-container">
+    </main>
+
+    <footer class="footer">
+        <div class="legend">
+            <span class="legend-item"><span class="legend-color" style="background:#61dafb"></span> Unsorted</span>
+            <span class="legend-item"><span class="legend-color" style="background:#e74c3c"></span> Comparing</span>
+            <span class="legend-item"><span class="legend-color" style="background:#f39c12"></span> Swapping</span>
+            <span class="legend-item"><span class="legend-color" style="background:#2ecc71"></span> Sorted</span>
+        </div>
+    </footer>
+
+    <script src="js/sortingAlgorithms.js"></script>
+    <script src="js/animator.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
